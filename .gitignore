@@ -1,0 +1,11 @@
+# Fichiers générés par Vagrant
+.vagrant/
+
+# Fichiers systèmes cachés (Mac / Windows)
+.DS_Store
+Thumbs.db
+
+# Dossiers d'éditeurs de code (VS Code, IntelliJ...)
+.vscode/
+.idea/
+*.swp
